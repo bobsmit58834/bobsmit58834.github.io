@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-17T19:03:00.000Z",
+ "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Finance Bill",
+   "url": "https://bills.parliament.uk/bills/4316",
+   "date": "2026-12-16T23:50:22.000Z",
+   "summary": "A Bill to make provision in connection with finance."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Social Housing Bill",
+   "url": "https://bills.parliament.uk/bills/4126",
+   "date": "2026-12-16T22:20:28.000Z",
+   "summary": "A Bill to make provision about social housing."
+  },
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "CDS RUSI Lecture: Establishing reality and offering hope",
+   "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+   "date": "2026-12-14T19:45:43.000Z",
+   "summary": "The 2026 annual RUSI lecture by the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton."
+  },
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "New powers to detect, deter and defeat hostile drones",
+   "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+   "date": "2026-12-14T16:11:59.000Z",
+   "summary": "Announces new counter-drone powers, stronger security at defence sites, and better support for personnel and their families."
+  },
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "'Made in Derby' nuclear reactors get £600 million boost",
+   "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+   "date": "2026-12-14T16:11:13.000Z",
+   "summary": "A £600 million contract to design submarine reactor plans in Derby, with the site expansion expected to create over 1,000 jobs."
+  },
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
+   "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+   "date": "2026-12-11T09:00:00.000Z",
+   "summary": "A new £3.85 billion contract will keep the RAF's Typhoon fleet operational for the next decade."
+  }
+ ]
+}

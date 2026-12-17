@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Defence Daybook: UK defence and politics news</title>
+<meta name="description" content="Official UK defence and politics news, easy to read.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12284c">
+<meta name="apple-mobile-web-app-title" content="Defence Daybook">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1420);--ink:light-dark(#14181f,#eceff4);--soft:light-dark(#555e6b,#aab4c2);--line:light-dark(#d9dde3,#2b3443);--tint:light-dark(#f3f5f8,#161e2c);--red:light-dark(#b80e2a,#ff8a96);--x:max(16px,calc((100% - 1120px)/2),env(safe-area-inset-left),env(safe-area-inset-right));--serif:Georgia,"Noto Serif",serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.2;overflow-wrap:break-word}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit}:focus-visible{outline:3px solid #c8102e;outline-offset:2px}
+header{background:#12284c;color:#fff;padding:calc(12px + env(safe-area-inset-top)) var(--x) 12px;display:flex;align-items:center;gap:10px}
+header img{width:36px;height:36px}
+h1{font-size:25px;flex:1}
+#today{font-size:15px;color:#d5deeb}
+nav{display:flex;padding-inline:var(--x);background:var(--bg);border-bottom:1px solid var(--line)}
+nav button{min-height:52px;padding:0 18px;font-weight:600;color:var(--soft);border-block:3px solid transparent}
+nav button[aria-pressed=true]{color:var(--ink);border-bottom-color:#c8102e}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px var(--x);font-size:15px;color:var(--soft)}
+#go{min-height:44px;text-decoration:underline;color:var(--ink)}
+main{padding:0 var(--x) 32px}
+article{padding:20px 0;border-top:1px solid var(--line)}
+article a{text-decoration:none}article a:hover{text-decoration:underline}
+h2{font-size:21px;margin-block:4px 6px}
+.m{font-size:14px;color:var(--soft)}.m b{color:var(--red)}
+#news article:first-child{border-top:3px solid var(--ink)}
+#news article:first-child h2{font-size:clamp(29px,4vw,40px);line-height:1.12}
+#news article:first-child p:last-child{font-size:19px}
+aside{background:var(--tint);padding:20px;margin-top:12px;align-self:start}
+aside>h2{margin:0 0 2px}aside>p{font-size:15px;color:var(--soft);margin-bottom:14px}
+aside article{padding:14px 0}h3{font-size:18px;margin-bottom:4px}aside article p{font-size:15px}
+aside .s{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+footer{background:#12284c;color:#d5deeb;padding:28px var(--x);font-size:15px}footer p{max-width:75ch;margin-bottom:14px}
+summary{min-height:44px;padding:10px 0;font-weight:600;color:#fff;cursor:pointer}
+@media(max-width:699px){
+nav{position:fixed;inset:auto 0 0;z-index:1;padding:0 0 env(safe-area-inset-bottom);border:0;border-top:1px solid var(--line)}
+nav button{flex:1;min-height:58px;padding:0}nav button[aria-pressed=true]{border-color:#c8102e transparent transparent}
+footer{padding-bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(min-width:900px){main.two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px}aside{margin-top:0}}
+</style></head><body>
+<header><img src="icon-192.png" alt=""><h1>Defence Daybook</h1><span id="today"></span></header>
+<nav aria-label="Sections"><button aria-pressed="true">All</button><button aria-pressed="false">Defence</button><button aria-pressed="false">Politics</button></nav>
+<div class="bar"><span id="say" role="status">Loading stories…</span><button id="go">Refresh</button></div>
+<main id="main"><div id="news"></div>
+<aside id="side" hidden><h2>Bills in Parliament</h2><p>Proposed laws with recent updates</p><div id="bills"></div></aside></main>
+<footer>
+<details><summary>Add Defence Daybook to your home screen</summary>
+<p>iPhone: open this page in Safari, tap Share, then Add to Home Screen.</p>
+<p>Android: open this page in Chrome, tap the three-dot menu, then Add to Home screen.</p></details>
+<p>Stories come from the Ministry of Defence, 10 Downing Street and UK Parliament. They give the official view, not independent reporting. Defence Daybook is not run or endorsed by any of them.</p>
+<p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Contains Parliamentary information licensed under the <a href="https://www.parliament.uk/site-information/copyright/open-parliament-licence/">Open Parliament Licence v3.0</a>.</p>
+<p>No accounts, adverts, cookies or tracking. GitHub hosts this site and may log visitors' IP addresses.</p>
+</footer>
+<script>
+const $=id=>document.getElementById(id),tabs=[...document.querySelectorAll('nav button')]
+let stories=[],tab='All'
+const el=(tag,text,cls='')=>Object.assign(document.createElement(tag),{textContent:text,className:cls})
+const day=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'long'})
+const card=(s,level)=>{
+  const a=el('article',''),m=el('p','','m'),h=el(level,''),link=el('a',s.headline)
+  link.href=s.url;h.append(link)
+  if(level==='h2')m.append(el('b',s.topic),` · ${s.source} · `)
+  m.append(day(s.date))
+  a.append(m,h,el('p',s.summary,'s'));return a
+}
+const draw=()=>{
+  const seen=stories.filter(s=>tab==='All'||s.topic===tab),isBill=s=>s.source==='UK Parliament'
+  const news=seen.filter(s=>!isBill(s)),bills=seen.filter(isBill)
+  $('news').replaceChildren(...news.length?news.map(s=>card(s,'h2')):[el('p','No news stories here at the moment.')])
+  $('bills').replaceChildren(...bills.map(s=>card(s,'h3')))
+  $('side').hidden=!bills.length
+  $('main').classList.toggle('two',!!bills.length)
+}
+tabs.forEach(b=>b.onclick=()=>{
+  tab=b.textContent
+  tabs.forEach(t=>t.setAttribute('aria-pressed',t===b))
+  draw();scrollTo(0,0)
+})
+async function load(){
+  $('today').textContent=new Date().toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})
+  try{
+    const res=await fetch('news.json',{cache:'no-cache'})
+    if(!res.ok)throw Error(res.status)
+    const data=await res.json()
+    stories=data.stories;draw()
+    $('say').textContent=(navigator.onLine?'':'You are offline. ')+'Updated '+day(data.updated)+', '+new Date(data.updated).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})
+  }catch{$('say').textContent='Could not load the stories. Check your connection and tap Refresh.'}
+}
+$('go').onclick=load
+document.addEventListener('visibilitychange',()=>document.hidden||load())
+load()
+navigator.serviceWorker?.register('sw.js')
+</script></body></html>
