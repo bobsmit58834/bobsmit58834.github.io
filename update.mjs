@@ -1,12 +1,12 @@
-// Fetches official news feeds and writes site/news.json. Self-check: node update.mjs --test
+// Fetches official news feeds and writes news.json. Self-check: node update.mjs --test
 import { readFile, writeFile } from 'node:fs/promises'
 import assert from 'node:assert/strict'
 
-const FILE = new URL('site/news.json', import.meta.url)
+const FILE = new URL('news.json', import.meta.url)
 const govuk = org => `https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=${org}&order=updated-newest`
 const FEEDS = [
   { source: 'Ministry of Defence', topic: 'Defence', url: govuk('ministry-of-defence'), max: 15 },
-  { source: '10 Downing Street', topic: 'Politics', url: govuk('prime-ministers-office-10-downing-street'), max: 8 },
+  { source: '10 Downing Street', topic: 'Politics', url: govuk('prime-ministers-office-no-10'), max: 8 },
   { source: 'UK Parliament', topic: 'Politics', url: 'https://bills.parliament.uk/rss/publicbills.rss', max: 8 },
 ]
 

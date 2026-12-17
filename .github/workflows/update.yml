@@ -28,20 +28,10 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add site/news.json
+          git add news.json
           git diff --cached --quiet || (git commit -m "Update stories" && git push)
-      - id: pages
-        uses: actions/configure-pages@v6
-      - name: Add the web address for Google and link previews
-        env:
-          BASE: ${{ steps.pages.outputs.base_url }}
-        run: |
-          BASE="${BASE%/}/"; BASE="https://${BASE#http*://}"
-          sed -i "s|<title>|<link rel=\"canonical\" href=\"$BASE\"><meta property=\"og:url\" content=\"$BASE\"><meta property=\"og:title\" content=\"Defence Daybook\"><meta property=\"og:description\" content=\"Official UK defence and politics news, easy to read.\"><meta property=\"og:image\" content=\"${BASE}icon-512.png\"><title>|" site/index.html
-          echo "<?xml version=\"1.0\" encoding=\"UTF-8\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>$BASE</loc></url></urlset>" > site/sitemap.xml
-          printf 'User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n' "$BASE" > site/robots.txt
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: .
       - id: deploy
         uses: actions/deploy-pages@v5
