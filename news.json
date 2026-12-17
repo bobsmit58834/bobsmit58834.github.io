@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-17T19:25:15.004Z",
+ "updated": "2026-12-17T20:48:31.676Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Social Housing Bill",
+   "url": "https://bills.parliament.uk/bills/4126",
+   "date": "2026-12-17T20:40:45.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about social housing."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Financial Services and Markets Bill",
+   "url": "https://bills.parliament.uk/bills/4129",
+   "date": "2026-12-17T19:55:24.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about the regulation of financial services and markets; and for connected purposes."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "European Partnership Bill",
+   "url": "https://bills.parliament.uk/bills/4337",
+   "date": "2026-12-17T19:35:24.000Z",
+   "summary": "Now at: Committee of the whole House. A Bill to Make provision about the implementation of treaties with the European Union; about the implementation of other treaties with countries or territories outside the United…"
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Commonhold and Leasehold Reform Bill",
+   "url": "https://bills.parliament.uk/bills/4331",
+   "date": "2026-12-17T19:31:37.000Z",
+   "summary": "Now at: Committee stage. A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in…"
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -8,14 +40,6 @@
    "url": "https://bills.parliament.uk/bills/4316",
    "date": "2026-12-17T18:59:31.000Z",
    "summary": "Now at: Committee stage. A Bill to make provision in connection with finance."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "European Partnership Bill",
-   "url": "https://bills.parliament.uk/bills/4337",
-   "date": "2026-12-17T17:35:12.000Z",
-   "summary": "Now at: Committee of the whole House. A Bill to Make provision about the implementation of treaties with the European Union; about the implementation of other treaties with countries or territories outside the United…"
   },
   {
    "source": "UK Parliament",
@@ -40,30 +64,6 @@
    "url": "https://bills.parliament.uk/bills/4022",
    "date": "2026-12-17T16:51:41.000Z",
    "summary": "Now at: Committee stage. A Bill to make new provision to address the legacy of the Northern Ireland Troubles."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill",
-   "url": "https://bills.parliament.uk/bills/4125",
-   "date": "2026-12-17T16:51:04.000Z",
-   "summary": "Now at: 3rd reading. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air traffic and air navigation services and…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Courts and Tribunals Bill",
-   "url": "https://bills.parliament.uk/bills/4083",
-   "date": "2026-12-17T16:42:16.000Z",
-   "summary": "Now at: Consideration of Lords amendments. A Bill to Make provision in relation to criminal courts in England and Wales; to make provision about the leadership of tribunals; to amend section 1 of the Children Act 1989…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Railways Bill",
-   "url": "https://bills.parliament.uk/bills/4030",
-   "date": "2026-12-17T15:45:37.000Z",
-   "summary": "Now at: Consideration of Lords amendments. A Bill to make provision about railways and railway services; and for connected purposes."
   },
   {
    "source": "Ministry of Defence",
