@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T10:51:46.663Z",
+ "updated": "2026-12-18T12:59:53.002Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Commonhold and Leasehold Reform Bill",
+   "url": "https://bills.parliament.uk/bills/4331",
+   "date": "2026-12-18T12:03:12.000Z",
+   "summary": "Now at: Committee stage. A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in…"
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill",
+   "url": "https://bills.parliament.uk/bills/4125",
+   "date": "2026-12-18T11:46:52.000Z",
+   "summary": "Now at: Consideration of Commons amendments and / or reasons. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air…"
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Cyber Security and Resilience (Network and Information Systems) Bill",
+   "url": "https://bills.parliament.uk/bills/4035",
+   "date": "2026-12-18T11:42:07.000Z",
+   "summary": "Now at: Royal Assent. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on…"
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -28,14 +52,6 @@
   {
    "source": "UK Parliament",
    "topic": "Politics",
-   "headline": "Commonhold and Leasehold Reform Bill",
-   "url": "https://bills.parliament.uk/bills/4331",
-   "date": "2026-12-17T19:31:37.000Z",
-   "summary": "Now at: Committee stage. A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
    "headline": "Finance Bill",
    "url": "https://bills.parliament.uk/bills/4316",
    "date": "2026-12-17T18:59:31.000Z",
@@ -48,22 +64,6 @@
    "url": "https://bills.parliament.uk/bills/4080",
    "date": "2026-12-17T17:10:44.000Z",
    "summary": "Now at: Report stage. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections,…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Health Bill",
-   "url": "https://bills.parliament.uk/bills/4124",
-   "date": "2026-12-17T17:09:57.000Z",
-   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Northern Ireland Troubles Bill",
-   "url": "https://bills.parliament.uk/bills/4022",
-   "date": "2026-12-17T16:51:41.000Z",
-   "summary": "Now at: Committee stage. A Bill to make new provision to address the legacy of the Northern Ireland Troubles."
   },
   {
    "source": "Ministry of Defence",
