@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-18T16:45:27.881Z",
+ "updated": "2026-12-18T18:55:12.050Z",
  "stories": [
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "Rebuilding industrial strength: Tech, defence and skilled jobs for Northern Ireland at the heart of PM's 10-year plan",
-   "url": "https://www.gov.uk/government/news/rebuildingindustrial-strength-tech-defence-and-skilled-jobs-for-northern-ireland-at-the-heart-of-pms-10-year-plan",
-   "date": "2026-12-18T15:54:00.000Z",
-   "summary": "Northern Ireland will be home to one of four new semiconductor manufacturing clusters, as part of the Prime Minister's 10-year national plan."
-  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -144,6 +136,14 @@
    "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026",
    "date": "2026-12-17T06:40:33.000Z",
    "summary": "The Prime Minister has announced the biggest council house building revolution in 40 years, which will reverse the damage of the 1980s sell-off."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM’s 10-year plan for Britain: end to rip-off rail fares and free bus travel for 16 and 17-year olds: 17 December 2026",
+   "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
+   "date": "2026-12-17T06:18:23.000Z",
+   "summary": "Millions of passengers across Britain will benefit from cheaper journeys from next year as the Prime Minister unveils major reforms to public transport in his 10-year plan for Britain today."
   },
   {
    "source": "Ministry of Defence",
