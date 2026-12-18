@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T20:45:44.178Z",
+ "updated": "2026-12-18T22:41:49.012Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "New crackdown on antisocial behaviour: 18 December 2026",
+   "url": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
+   "date": "2026-12-18T22:30:00.000Z",
+   "summary": "People whose high streets and neighbourhoods are plagued by antisocial behaviour will see extra police sent in to clean it up, with new powers for mayors, councils and police chiefs."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -136,14 +144,6 @@
    "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026",
    "date": "2026-12-17T06:40:33.000Z",
    "summary": "The Prime Minister has announced the biggest council house building revolution in 40 years, which will reverse the damage of the 1980s sell-off."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM’s 10-year plan for Britain: end to rip-off rail fares and free bus travel for 16 and 17-year olds: 17 December 2026",
-   "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
-   "date": "2026-12-17T06:18:23.000Z",
-   "summary": "Millions of passengers across Britain will benefit from cheaper journeys from next year as the Prime Minister unveils major reforms to public transport in his 10-year plan for Britain today."
   },
   {
    "source": "Ministry of Defence",
