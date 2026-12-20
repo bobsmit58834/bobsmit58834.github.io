@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T18:54:47.409Z",
+ "updated": "2026-12-20T21:00:36.476Z",
  "stories": [
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+   "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+   "date": "2026-12-20T18:57:55.000Z",
+   "summary": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data."
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -240,14 +248,6 @@
    "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
    "date": "2026-12-07T13:59:12.000Z",
    "summary": "National Armaments has awarded a £31.7 million contract to Thales UK to continue to operate the High-G Testing and Training Facility at RAF Cranwell."
-  },
-  {
-   "source": "Ministry of Defence",
-   "topic": "Defence",
-   "headline": "Major defence investment summit brings total investment into UK defence this year to £16 billion",
-   "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
-   "date": "2026-12-07T12:35:53.000Z",
-   "summary": "More cutting-edge military technology will be available to UK Armed Forces personnel, following the most significant collaboration between UK defence and private finance since the Second World War."
   }
  ]
 }
