@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T10:59:04.693Z",
+ "updated": "2026-12-21T13:09:30.400Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Resale of Tickets Bill",
+   "url": "https://bills.parliament.uk/bills/4346",
+   "date": "2026-12-21T12:31:21.000Z",
+   "summary": "Now at: 2nd reading. A Bill to make provision about the resale of tickets for live events."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "New industry and lower bills for communities in Wales through ten-year Plan for Britain",
+   "url": "https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain",
+   "date": "2026-12-21T11:47:49.000Z",
+   "summary": "The plan sets out the Prime Minister's vision for a re-industrialised Wales where communities are helped through industrial transition rather than left behind."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill",
+   "url": "https://bills.parliament.uk/bills/4125",
+   "date": "2026-12-21T11:42:35.000Z",
+   "summary": "Now at: Consideration of Commons amendments and / or reasons. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air…"
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Representation of the People Bill",
+   "url": "https://bills.parliament.uk/bills/4080",
+   "date": "2026-12-21T10:59:04.000Z",
+   "summary": "Now at: Report stage. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections,…"
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -36,14 +68,6 @@
   {
    "source": "UK Parliament",
    "topic": "Politics",
-   "headline": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill",
-   "url": "https://bills.parliament.uk/bills/4125",
-   "date": "2026-12-18T11:46:52.000Z",
-   "summary": "Now at: Consideration of Commons amendments and / or reasons. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
    "headline": "Cyber Security and Resilience (Network and Information Systems) Bill",
    "url": "https://bills.parliament.uk/bills/4035",
    "date": "2026-12-18T11:42:07.000Z",
@@ -72,22 +96,6 @@
    "url": "https://bills.parliament.uk/bills/4337",
    "date": "2026-12-17T19:35:24.000Z",
    "summary": "Now at: Committee of the whole House. A Bill to Make provision about the implementation of treaties with the European Union; about the implementation of other treaties with countries or territories outside the United…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Finance Bill",
-   "url": "https://bills.parliament.uk/bills/4316",
-   "date": "2026-12-17T18:59:31.000Z",
-   "summary": "Now at: Committee stage. A Bill to make provision in connection with finance."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Representation of the People Bill",
-   "url": "https://bills.parliament.uk/bills/4080",
-   "date": "2026-12-17T17:10:44.000Z",
-   "summary": "Now at: Report stage. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections,…"
   },
   {
    "source": "Ministry of Defence",
@@ -144,14 +152,6 @@
    "url": "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce",
    "date": "2026-12-17T10:07:15.000Z",
    "summary": "Minister for Veterans and People, Calvin Bailey MBE MP, closes the UK's Chairpersonship of the OSCE Forum for Security Co-operation, underlining that the OSCE matters more than ever and that the UK will stand with…"
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "Failing water companies to be brought into public or not-for-profit ownership under PM's water overhaul in his 10-year Plan for Britain: 17 December 2026",
-   "url": "https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202",
-   "date": "2026-12-17T07:27:26.000Z",
-   "summary": "Water companies that seriously and persistently fail their customers will be brought into mutual, not-for-profit or public ownership under a fundamental overhaul of England's water system, as Prime Minister Andy…"
   },
   {
    "source": "Ministry of Defence",
