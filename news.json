@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T05:05:57.184Z",
+ "updated": "2026-12-21T07:31:32.361Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM: A route off the streets for everyone who needs it this Christmas",
+   "url": "https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas",
+   "date": "2026-12-21T06:00:03.000Z",
+   "summary": "People sleeping rough across England will have the offer of a warm, safe place this Christmas, delivering on the Prime Minister’s pledge to offer everyone a route off the streets by Christmas Day."
+  },
   {
    "source": "Ministry of Defence",
    "topic": "Defence",
@@ -144,14 +152,6 @@
    "url": "https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202",
    "date": "2026-12-17T07:27:26.000Z",
    "summary": "Water companies that seriously and persistently fail their customers will be brought into mutual, not-for-profit or public ownership under a fundamental overhaul of England's water system, as Prime Minister Andy…"
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM announces £60bn fund for biggest council house building revolution in 40 years: 17 December 2026",
-   "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026",
-   "date": "2026-12-17T06:40:33.000Z",
-   "summary": "The Prime Minister has announced the biggest council house building revolution in 40 years, which will reverse the damage of the 1980s sell-off."
   },
   {
    "source": "Ministry of Defence",
