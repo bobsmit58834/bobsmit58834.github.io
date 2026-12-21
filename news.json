@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T18:56:41.015Z",
+ "updated": "2026-12-21T20:50:35.487Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM call with the leader of Spain’s Peoples Party and future Prime Minister of Spain, Alberto Núñez Feijóo: 21 December 2026",
+   "url": "https://www.gov.uk/government/news/pm-call-with-the-leader-of-spains-peoples-party-and-future-prime-minister-of-spain-alberto-nunez-feijoo-21-december-2026",
+   "date": "2026-12-21T19:03:27.000Z",
+   "summary": "The Prime Minister spoke to Alberto Núñez Feijóo, the leader of Spain’s Peoples Party and future Prime Minister of Spain, today."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -136,14 +144,6 @@
    "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
    "date": "2026-12-17T11:12:53.000Z",
    "summary": "Prime Minister Andy Burnham's speech at Hope for Britain launch."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "Minister for the Office for the Prime Minister and Cabinet",
-   "url": "https://www.gov.uk/government/news/minister-for-the-office-for-the-prime-minister-and-cabinet",
-   "date": "2026-12-17T10:26:49.000Z",
-   "summary": "Hamish Falconer has today been given the title of Minister for the Office for the Prime Minister and Cabinet."
   },
   {
    "source": "Ministry of Defence",
