@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T14:59:38.387Z",
+ "updated": "2026-12-21T16:55:27.778Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-12-21T16:24:40.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -88,14 +96,6 @@
    "url": "https://bills.parliament.uk/bills/4126",
    "date": "2026-12-17T20:54:34.000Z",
    "summary": "Now at: Report stage. A Bill to make provision about social housing."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Financial Services and Markets Bill",
-   "url": "https://bills.parliament.uk/bills/4129",
-   "date": "2026-12-17T19:55:24.000Z",
-   "summary": "Now at: Report stage. A Bill to make provision about the regulation of financial services and markets; and for connected purposes."
   },
   {
    "source": "Ministry of Defence",
