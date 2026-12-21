@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T13:09:30.400Z",
+ "updated": "2026-12-21T14:59:38.387Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Highways (Financing) Bill",
+   "url": "https://bills.parliament.uk/bills/4290",
+   "date": "2026-12-21T14:01:37.000Z",
+   "summary": "Now at: 2nd reading. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a…"
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -88,14 +96,6 @@
    "url": "https://bills.parliament.uk/bills/4129",
    "date": "2026-12-17T19:55:24.000Z",
    "summary": "Now at: Report stage. A Bill to make provision about the regulation of financial services and markets; and for connected purposes."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "European Partnership Bill",
-   "url": "https://bills.parliament.uk/bills/4337",
-   "date": "2026-12-17T19:35:24.000Z",
-   "summary": "Now at: Committee of the whole House. A Bill to Make provision about the implementation of treaties with the European Union; about the implementation of other treaties with countries or territories outside the United…"
   },
   {
    "source": "Ministry of Defence",
