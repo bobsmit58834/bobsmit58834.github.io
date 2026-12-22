@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-22T14:58:17.755Z",
+ "updated": "2026-12-22T16:57:53.610Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-12-22T16:26:46.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Infant (Born Alive) Protection Bill",
+   "url": "https://bills.parliament.uk/bills/4147",
+   "date": "2026-12-22T15:00:12.000Z",
+   "summary": "Now at: 2nd reading. A Bill to require that an infant born alive after an attempted termination of pregnancy receives appropriate medical treatment and care; to make provision about enforcement of that requirement; and…"
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -32,14 +48,6 @@
    "url": "https://www.gov.uk/government/news/pm-call-with-the-leader-of-spains-peoples-party-alberto-nunez-feijoo-21-december-2026",
    "date": "2026-12-21T19:03:00.000Z",
    "summary": "The Prime Minister spoke to Alberto Núñez Feijóo, the leader of Spain’s Peoples Party, today."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Health Bill",
-   "url": "https://bills.parliament.uk/bills/4124",
-   "date": "2026-12-21T17:20:12.000Z",
-   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
   },
   {
    "source": "UK Parliament",
@@ -104,14 +112,6 @@
    "url": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
    "date": "2026-12-18T22:30:00.000Z",
    "summary": "People whose high streets and neighbourhoods are plagued by antisocial behaviour will see extra police sent in to clean it up, with new powers for mayors, councils and police chiefs."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Commonhold and Leasehold Reform Bill",
-   "url": "https://bills.parliament.uk/bills/4331",
-   "date": "2026-12-18T12:03:12.000Z",
-   "summary": "Now at: Committee stage. A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in…"
   },
   {
    "source": "Ministry of Defence",
