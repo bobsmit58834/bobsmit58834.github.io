@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T13:05:10.886Z",
+ "updated": "2026-12-22T14:58:17.755Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+   "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+   "date": "2026-12-22T13:31:56.000Z",
+   "summary": "The Prime Minister chaired the first meeting of the Cabinet Committee on Artificial Intelligence yesterday."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -136,14 +144,6 @@
    "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
    "date": "2026-12-17T12:26:43.000Z",
    "summary": "The Prime Minister has today set out his Plan for Britain - Hope for Britain: a ten-year plan to put people and places back in control. It will take the country into an entirely new direction, breaking with the…"
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM speech at Hope for Britain launch: 17 December 2026",
-   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
-   "date": "2026-12-17T11:12:53.000Z",
-   "summary": "Prime Minister Andy Burnham's speech at Hope for Britain launch."
   },
   {
    "source": "Ministry of Defence",
