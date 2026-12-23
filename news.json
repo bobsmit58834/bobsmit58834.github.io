@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-23T13:05:51.592Z",
+ "updated": "2026-12-23T14:59:45.295Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM Letter to the Armed Forces: 23 December 2026",
+   "url": "https://www.gov.uk/government/publications/pm-letter-to-the-armed-forces-23-december-2026",
+   "date": "2026-12-23T14:58:52.000Z",
+   "summary": "Letter from the Prime Minister Andy Burnham to the Armed Forces at Christmas."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM Letter to the Emergency Services: 23 December 2026",
+   "url": "https://www.gov.uk/government/publications/pm-letter-to-the-emergency-services-23-december-2026",
+   "date": "2026-12-23T14:56:05.000Z",
+   "summary": "Letter from the Prime Minister Andy Burnham to the Emergency Services at Christmas."
+  },
   {
    "source": "Ministry of Defence",
    "topic": "Defence",
@@ -136,22 +152,6 @@
    "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
    "date": "2026-12-17T14:02:49.000Z",
    "summary": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery"
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM statement to the House of Commons: 17 December 2026",
-   "url": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026",
-   "date": "2026-12-17T13:24:25.000Z",
-   "summary": "Prime Minister Andy Burnham's statement to the House of Commons."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control",
-   "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
-   "date": "2026-12-17T12:26:43.000Z",
-   "summary": "The Prime Minister has today set out his Plan for Britain - Hope for Britain: a ten-year plan to put people and places back in control. It will take the country into an entirely new direction, breaking with the…"
   },
   {
    "source": "Ministry of Defence",
