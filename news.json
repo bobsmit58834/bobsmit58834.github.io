@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-23T14:59:45.295Z",
+ "updated": "2026-12-23T16:57:07.090Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Highways (Financing) Bill",
+   "url": "https://bills.parliament.uk/bills/4290",
+   "date": "2026-12-23T16:44:10.000Z",
+   "summary": "Now at: 2nd reading. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a…"
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM Letter to Prison Officers and Border Force Personnel: 23 December 2026",
+   "url": "https://www.gov.uk/government/publications/pm-letter-to-prison-officers-and-border-force-personnel-23-december-2026",
+   "date": "2026-12-23T15:12:15.000Z",
+   "summary": "Letter from the Prime Minister Andy Burnham to Prison Officers and Border Force Personnel at Christmas."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM Letter to NHS workers: 23 December 2026",
+   "url": "https://www.gov.uk/government/publications/pm-letter-to-nhs-workers-23-december-2026",
+   "date": "2026-12-23T15:07:44.000Z",
+   "summary": "Letter from the Prime Minister Andy Burnham to NHS workers at Christmas."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM Letter to Frontline carers: 23 December 2026",
+   "url": "https://www.gov.uk/government/publications/pm-letter-to-frontline-carers-23-december-2026",
+   "date": "2026-12-23T15:04:34.000Z",
+   "summary": "Letter from the Prime Minister Andy Burnham to Frontline carers at Christmas."
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -76,14 +108,6 @@
   {
    "source": "UK Parliament",
    "topic": "Politics",
-   "headline": "Highways (Financing) Bill",
-   "url": "https://bills.parliament.uk/bills/4290",
-   "date": "2026-12-21T14:01:37.000Z",
-   "summary": "Now at: 2nd reading. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
    "headline": "Resale of Tickets Bill",
    "url": "https://bills.parliament.uk/bills/4346",
    "date": "2026-12-21T12:31:21.000Z",
@@ -114,14 +138,6 @@
    "summary": "Now at: Report stage. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections,…"
   },
   {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM: A route off the streets for everyone who needs it this Christmas",
-   "url": "https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas",
-   "date": "2026-12-21T06:00:03.000Z",
-   "summary": "People sleeping rough across England will have the offer of a warm, safe place this Christmas, delivering on the Prime Minister’s pledge to offer everyone a route off the streets by Christmas Day."
-  },
-  {
    "source": "Ministry of Defence",
    "topic": "Defence",
    "headline": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
@@ -130,28 +146,12 @@
    "summary": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive military data."
   },
   {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "New crackdown on antisocial behaviour: 18 December 2026",
-   "url": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
-   "date": "2026-12-18T22:30:00.000Z",
-   "summary": "People whose high streets and neighbourhoods are plagued by antisocial behaviour will see extra police sent in to clean it up, with new powers for mayors, councils and police chiefs."
-  },
-  {
    "source": "Ministry of Defence",
    "topic": "Defence",
    "headline": "How we protected the UK and space in November 2026",
    "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
    "date": "2026-12-17T15:25:14.000Z",
    "summary": "This report was issued in December 2026 and covers the time period 1 November 2026 to 30 November 2026 inclusive."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
-   "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
-   "date": "2026-12-17T14:02:49.000Z",
-   "summary": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery"
   },
   {
    "source": "Ministry of Defence",
