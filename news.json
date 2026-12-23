@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T22:46:03.402Z",
+ "updated": "2026-12-23T01:12:27.926Z",
  "stories": [
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "UK recycles nuclear submarine for first time",
+   "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+   "date": "2026-12-23T00:01:03.000Z",
+   "summary": "A Royal Navy nuclear submarine that served the nation for decades has been structurally dismantled and prepared to be recycled for the first time."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -240,14 +248,6 @@
    "url": "https://www.gov.uk/government/news/support-for-crucial-royal-navy-weapon-mounts-secured",
    "date": "2026-12-07T14:16:43.000Z",
    "summary": "National Armaments has awarded a five-year contract to ISTEC Services Limited to sustain the mounts used across the Royal Navy and Royal Fleet Auxiliary (RFA)."
-  },
-  {
-   "source": "Ministry of Defence",
-   "topic": "Defence",
-   "headline": "Thales UK contract secures RAF's High-G training centrifuge",
-   "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
-   "date": "2026-12-07T13:59:12.000Z",
-   "summary": "National Armaments has awarded a £31.7 million contract to Thales UK to continue to operate the High-G Testing and Training Facility at RAF Cranwell."
   }
  ]
 }
