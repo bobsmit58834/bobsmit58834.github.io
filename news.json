@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T16:57:07.090Z",
+ "updated": "2026-12-23T18:58:44.276Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-12-23T17:29:36.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -56,14 +64,6 @@
    "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
    "date": "2026-12-23T00:01:03.000Z",
    "summary": "A Royal Navy nuclear submarine that served the nation for decades has been structurally dismantled and prepared to be recycled for the first time."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Health Bill",
-   "url": "https://bills.parliament.uk/bills/4124",
-   "date": "2026-12-22T16:26:46.000Z",
-   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
   },
   {
    "source": "UK Parliament",
