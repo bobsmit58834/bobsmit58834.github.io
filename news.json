@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T10:58:09.401Z",
+ "updated": "2026-12-24T13:05:07.320Z",
  "stories": [
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-12-24T12:33:40.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Highways (Financing) Bill",
+   "url": "https://bills.parliament.uk/bills/4290",
+   "date": "2026-12-24T12:18:50.000Z",
+   "summary": "Now at: 2nd reading. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a…"
+  },
+  {
+   "source": "UK Parliament",
+   "topic": "Politics",
+   "headline": "Financial Services and Markets Bill",
+   "url": "https://bills.parliament.uk/bills/4129",
+   "date": "2026-12-24T12:12:43.000Z",
+   "summary": "Now at: Report stage. A Bill to make provision about the regulation of financial services and markets; and for connected purposes."
+  },
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+   "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "date": "2026-12-24T12:04:49.000Z",
+   "summary": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today."
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -24,22 +56,6 @@
    "url": "https://www.gov.uk/government/news/pm-call-with-prime-minister-eisenkot-of-israel-23-december-2026",
    "date": "2026-12-23T21:03:37.000Z",
    "summary": "The Prime Minister spoke to Israeli Prime Minister Gadi Eisenkot today to congratulate him on successfully forming a government."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Health Bill",
-   "url": "https://bills.parliament.uk/bills/4124",
-   "date": "2026-12-23T17:29:36.000Z",
-   "summary": "Now at: Report stage. A Bill to make provision about health and social care."
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Highways (Financing) Bill",
-   "url": "https://bills.parliament.uk/bills/4290",
-   "date": "2026-12-23T16:44:10.000Z",
-   "summary": "Now at: 2nd reading. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a…"
   },
   {
    "source": "10 Downing Street",
@@ -128,14 +144,6 @@
    "url": "https://bills.parliament.uk/bills/4125",
    "date": "2026-12-21T11:42:35.000Z",
    "summary": "Now at: Consideration of Commons amendments and / or reasons. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air…"
-  },
-  {
-   "source": "UK Parliament",
-   "topic": "Politics",
-   "headline": "Representation of the People Bill",
-   "url": "https://bills.parliament.uk/bills/4080",
-   "date": "2026-12-21T10:59:04.000Z",
-   "summary": "Now at: Report stage. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections,…"
   },
   {
    "source": "Ministry of Defence",
@@ -240,14 +248,6 @@
    "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
    "date": "2026-12-08T00:01:00.000Z",
    "summary": "Plans for 50,000 defence job opportunities a year to tackle youth unemployment ."
-  },
-  {
-   "source": "Ministry of Defence",
-   "topic": "Defence",
-   "headline": "Support for crucial Royal Navy weapon mounts secured",
-   "url": "https://www.gov.uk/government/news/support-for-crucial-royal-navy-weapon-mounts-secured",
-   "date": "2026-12-07T14:16:43.000Z",
-   "summary": "National Armaments has awarded a five-year contract to ISTEC Services Limited to sustain the mounts used across the Royal Navy and Royal Fleet Auxiliary (RFA)."
   }
  ]
 }
