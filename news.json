@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T20:51:31.896Z",
+ "updated": "2026-12-30T22:48:22.188Z",
  "stories": [
+  {
+   "source": "Ministry of Defence",
+   "topic": "Defence",
+   "headline": "The Military and Civilian Divisions of the New Year Honours 2027",
+   "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+   "date": "2026-12-30T22:30:00.000Z",
+   "summary": "Armed forces personnel and civilians have been granted state honours, including operational awards, by His Majesty The King in the annual New Year Honours list."
+  },
   {
    "source": "UK Parliament",
    "topic": "Politics",
@@ -240,14 +248,6 @@
    "url": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
    "date": "2026-12-08T16:18:39.000Z",
    "summary": "The Ministry of Defence (MOD) has published the guide to involve businesses earlier in defence planning."
-  },
-  {
-   "source": "Ministry of Defence",
-   "topic": "Defence",
-   "headline": "Defence Jobs Plan to tackle youth unemployment",
-   "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
-   "date": "2026-12-08T00:01:00.000Z",
-   "summary": "Plans for 50,000 defence job opportunities a year to tackle youth unemployment ."
   }
  ]
 }
