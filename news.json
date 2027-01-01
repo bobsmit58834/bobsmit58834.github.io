@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T08:56:51.596Z",
+ "updated": "2027-01-01T10:53:58.044Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "Support to give millions breathing space comes into force",
+   "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+   "date": "2027-01-01T10:22:54.000Z",
+   "summary": "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect."
+  },
   {
    "source": "Ministry of Defence",
    "topic": "Defence",
@@ -96,14 +104,6 @@
    "url": "https://www.gov.uk/government/publications/pm-letter-to-the-armed-forces-23-december-2026",
    "date": "2026-12-23T14:58:52.000Z",
    "summary": "Letter from the Prime Minister Andy Burnham to the Armed Forces at Christmas."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM Letter to the Emergency Services: 23 December 2026",
-   "url": "https://www.gov.uk/government/publications/pm-letter-to-the-emergency-services-23-december-2026",
-   "date": "2026-12-23T14:56:05.000Z",
-   "summary": "Letter from the Prime Minister Andy Burnham to the Emergency Services at Christmas."
   },
   {
    "source": "Ministry of Defence",
