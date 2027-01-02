@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T22:43:15.544Z",
+ "updated": "2027-01-02T01:05:12.004Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM call with President Trump of the United States: 1 January 2027",
+   "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+   "date": "2027-01-01T23:06:08.000Z",
+   "summary": "Prime Minister Andy Burnham spoke to the President of the United States this evening."
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -96,14 +104,6 @@
    "url": "https://www.gov.uk/government/publications/pm-letter-to-frontline-carers-23-december-2026",
    "date": "2026-12-23T15:04:34.000Z",
    "summary": "Letter from the Prime Minister Andy Burnham to Frontline carers at Christmas."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM Letter to the Armed Forces: 23 December 2026",
-   "url": "https://www.gov.uk/government/publications/pm-letter-to-the-armed-forces-23-december-2026",
-   "date": "2026-12-23T14:58:52.000Z",
-   "summary": "Letter from the Prime Minister Andy Burnham to the Armed Forces at Christmas."
   },
   {
    "source": "Ministry of Defence",
