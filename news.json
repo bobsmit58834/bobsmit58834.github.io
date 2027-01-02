@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-02T12:54:59.707Z",
+ "updated": "2027-01-02T14:43:38.529Z",
  "stories": [
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "PM call with President Christodoulides of Cyprus: 2 January 2027",
+   "url": "https://www.gov.uk/government/news/pm-call-with-president-christodoulides-of-cyprus-2-january-2027",
+   "date": "2027-01-02T13:45:34.000Z",
+   "summary": "The Prime Minister spoke to the President of Cyprus, Nikos Christodoulides, this morning."
+  },
+  {
+   "source": "10 Downing Street",
+   "topic": "Politics",
+   "headline": "Prime Minister's statement on the Middle East: 2 January 2027",
+   "url": "https://www.gov.uk/government/news/prime-ministers-statement-on-the-middle-east-2-january-2027",
+   "date": "2027-01-02T13:45:00.000Z",
+   "summary": "This morning the Prime Minister Andy Burnham chaired a COBR meeting in response to developments in the Middle East."
+  },
   {
    "source": "10 Downing Street",
    "topic": "Politics",
@@ -88,22 +104,6 @@
    "url": "https://www.gov.uk/government/publications/pm-letter-to-prison-officers-and-border-force-personnel-23-december-2026",
    "date": "2026-12-23T15:12:15.000Z",
    "summary": "Letter from the Prime Minister Andy Burnham to Prison Officers and Border Force Personnel at Christmas."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM Letter to NHS workers: 23 December 2026",
-   "url": "https://www.gov.uk/government/publications/pm-letter-to-nhs-workers-23-december-2026",
-   "date": "2026-12-23T15:07:44.000Z",
-   "summary": "Letter from the Prime Minister Andy Burnham to NHS workers at Christmas."
-  },
-  {
-   "source": "10 Downing Street",
-   "topic": "Politics",
-   "headline": "PM Letter to Frontline carers: 23 December 2026",
-   "url": "https://www.gov.uk/government/publications/pm-letter-to-frontline-carers-23-december-2026",
-   "date": "2026-12-23T15:04:34.000Z",
-   "summary": "Letter from the Prime Minister Andy Burnham to Frontline carers at Christmas."
   },
   {
    "source": "Ministry of Defence",
